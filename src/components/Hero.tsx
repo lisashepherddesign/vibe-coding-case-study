@@ -56,7 +56,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >V</span>
               <span 
@@ -65,7 +65,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >i</span>
               <span 
@@ -74,7 +74,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >b</span>
               <span 
@@ -83,7 +83,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >e</span>
               <span className="inline-block mx-4"></span>
@@ -93,7 +93,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >C</span>
               <span 
@@ -102,7 +102,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >o</span>
               <span 
@@ -111,7 +111,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >d</span>
               <span 
@@ -120,7 +120,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >i</span>
               <span 
@@ -129,7 +129,7 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >n</span>
               <span 
@@ -138,10 +138,10 @@ export function Hero() {
                   fontSize: '1.2em',
                   fontFamily: 'Handjet, monospace',
                   fontWeight: 'bold',
-                  textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)'
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)'
                 }}
               >g</span>
-              <span className="inline-block text-pink-400 pixelated-text" style={{ textShadow: '0 0 15px rgba(0, 0, 0, 0.7), 0 0 30px rgba(0, 0, 0, 0.4)' }}>?</span>
+              <span className="inline-block text-pink-400 pixelated-text" style={{ textShadow: '0 0 15px rgba(255, 255, 255, 0.7), 0 0 30px rgba(255, 255, 255, 0.4)' }}>?</span>
             </h1>
           </div>
           
